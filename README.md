@@ -45,6 +45,12 @@ Click any banner below to visit the corresponding repository.
 </p>
 
 
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-LetItSnow">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-LetItSnow/main/assets/letitsnow_banner.svg" width="700">
+  </a>
+</p>
+
 ## Notes
 
 - These are an unofficial fan mods and is not affiliated with the LethalFantasy developers.
@@ -56,6 +62,6 @@ If you enjoy Lethal Fantasy, please support its creator first:
 ❤️ LadyAlice  
 https://www.patreon.com/cw/LadyAliceR18
 
-If you'd like to support the development of these community mods and tools:
+If you'd like to support the development of these mods and tools:
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E6Z42AUOBQ)
