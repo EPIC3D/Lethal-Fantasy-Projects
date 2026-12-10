@@ -6,6 +6,13 @@ Featured projects include gameplay mods, accessibility tools, AI-powered voice t
 
 Click any banner below to visit the corresponding repository.
 
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-TTS">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-TTS/main/docs/images/logo/lethalfantasy_tts_banner.svg" width="700">
+  </a>
+</p>
+
 <p align="center">
   <a href="https://github.com/EPIC3D/LethalFantasy-VoiceCrucible">
     <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-VoiceCrucible/main/docs/images/logo/voice_crucible_banner.svg" width="700">
@@ -24,11 +31,6 @@ Click any banner below to visit the corresponding repository.
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/EPIC3D/LethalFantasy-TTS">
-    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-TTS/main/docs/images/logo/lethalfantasy_tts_banner.svg" width="700">
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/EPIC3D/LethalFantasy-RealityCheck">
