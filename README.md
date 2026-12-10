@@ -1,2 +1,59 @@
-# Lethal-Fantasy-Projects
-A collection of mods, tools and magical audio systems for Lethal Fantasy.
+# Lethal Fantasy Projects by EPIC3D
+
+This repository serves as a central hub for community-created projects developed by EPIC3D for Lethal Fantasy.
+
+Featured projects include gameplay mods, accessibility tools, AI-powered voice technologies, haptic feedback integrations, and various experimental systems designed to enhance and expand the game experience.
+
+Click any banner below to visit the corresponding repository.
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-VoiceCrucible">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-VoiceCrucible/main/docs/images/logo/voice_crucible_banner.svg" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-HandleWithCare">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-HandleWithCare/main/docs/assets/handle_with_care_banner.png" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-SimHub-Haptics">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-SimHub-Haptics/main/docs/images/logo/simhub_haptics_banner.svg" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-TTS">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-TTS/main/docs/images/logo/lethalfantasy_tts_banner.svg" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-RealityCheck">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-RealityCheck/main/docs/images/realitycheck_banner.svg" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-Manabound">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-Manabound/main/assets/manabound_banner.svg" width="700">
+  </a>
+</p>
+
+
+## Notes
+
+- These are an unofficial fan mods and is not affiliated with the LethalFantasy developers.
+
+## Support
+
+If you enjoy Lethal Fantasy, please support its creator first:
+
+❤️ LadyAlice  
+https://www.patreon.com/cw/LadyAliceR18
+
+If you'd like to support the development of these community mods and tools:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E6Z42AUOBQ)
