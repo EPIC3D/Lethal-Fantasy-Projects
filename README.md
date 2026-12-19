@@ -51,6 +51,18 @@ Click any banner below to visit the corresponding repository.
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-VirtualReality">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-VirtualReality/main/assets/virtualreality_banner.svg" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-Gamepad">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-Gamepad/main/assets/gamepad_banner.svg" width="700">
+  </a>
+</p>
+
 ## Notes
 
 - These are an unofficial fan mods and is not affiliated with the LethalFantasy developers.
