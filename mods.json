@@ -11,8 +11,8 @@
       "repo": "EPIC3D/LethalFantasy-Manabound"
     },
     {
-      "name": "RealityCheck + Mod Menu",
-      "description": "Real sizes and physics, and the MODS tab in the game's settings.",
+      "name": "RealityCheck",
+      "description": "Real sizes and physics.",
       "repo": "EPIC3D/LethalFantasy-RealityCheck"
     },
     {
