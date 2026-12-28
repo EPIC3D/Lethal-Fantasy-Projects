@@ -1,0 +1,44 @@
+{
+  "mods": [
+    {
+      "name": "Handle With Care",
+      "description": "Poke, pat and tickle in the lobby.",
+      "repo": "EPIC3D/LethalFantasy-HandleWithCare"
+    },
+    {
+      "name": "Manabound",
+      "description": "A small hidden story during a run.",
+      "repo": "EPIC3D/LethalFantasy-Manabound"
+    },
+    {
+      "name": "RealityCheck + Mod Menu",
+      "description": "Real sizes and physics, and the MODS tab in the game's settings.",
+      "repo": "EPIC3D/LethalFantasy-RealityCheck"
+    },
+    {
+      "name": "Let It Snow",
+      "description": "Adds snow to the levels.",
+      "repo": "EPIC3D/LethalFantasy-LetItSnow"
+    },
+    {
+      "name": "Text to Speech",
+      "description": "Voices the dialogue.",
+      "repo": "EPIC3D/LethalFantasy-TTS"
+    },
+    {
+      "name": "Gamepad",
+      "description": "Controller support.",
+      "repo": "EPIC3D/LethalFantasy-Gamepad"
+    },
+    {
+      "name": "Virtual Reality",
+      "description": "Play in VR through OpenXR.",
+      "repo": "EPIC3D/LethalFantasy-VirtualReality"
+    },
+    {
+      "name": "SimHub Haptics",
+      "description": "Haptic feedback through SimHub.",
+      "repo": "EPIC3D/LethalFantasy-SimHub-Haptics"
+    }
+  ]
+}
