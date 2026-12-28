@@ -7,7 +7,7 @@ Featured projects include gameplay mods, accessibility tools, AI-powered voice t
 Click any banner below to visit the corresponding repository.
 
 
-**New here?** The Mod Manager installs BepInEx and the signed mods for you, and keeps them up to date.
+**New here?** The Mod Manager installs BepInEx and the signed mods for you, and keeps them up to date. RealityCheck and Text to Speech are ready for it; the other mods follow one by one, each with its next release.
 
 <p align="center">
   <a href="https://github.com/EPIC3D/LethalFantasy-ModManager">
