@@ -7,6 +7,14 @@ Featured projects include gameplay mods, accessibility tools, AI-powered voice t
 Click any banner below to visit the corresponding repository.
 
 
+**New here?** The Mod Manager installs BepInEx and the signed mods for you, and keeps them up to date.
+
+<p align="center">
+  <a href="https://github.com/EPIC3D/LethalFantasy-ModManager">
+    <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-ModManager/main/docs/images/modmanager_banner.svg" width="700">
+  </a>
+</p>
+
 <p align="center">
   <a href="https://github.com/EPIC3D/LethalFantasy-TTS">
     <img src="https://raw.githubusercontent.com/EPIC3D/LethalFantasy-TTS/main/docs/images/logo/lethalfantasy_tts_banner.svg" width="700">
