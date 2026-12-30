@@ -1,0 +1,88 @@
+name: Update Download Statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Calculate downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          repos = [
+              "LethalFantasy-ModManager",
+              "LethalFantasy-TTS",
+              "LethalFantasy-VoiceCrucible",
+              "LethalFantasy-HandleWithCare",
+              "LethalFantasy-SimHub-Haptics",
+              "LethalFantasy-RealityCheck",
+              "LethalFantasy-Manabound",
+              "LethalFantasy-LetItSnow",
+              "LethalFantasy-VirtualReality",
+              "LethalFantasy-Gamepad",
+          ]
+
+          total = 0
+
+          for repo in repos:
+              page = 1
+              repo_total = 0
+
+              while True:
+                  url = (
+                      f"https://api.github.com/repos/EPIC3D/"
+                      f"{repo}/releases?per_page=100&page={page}"
+                  )
+
+                  request = urllib.request.Request(
+                      url,
+                      headers={
+                          "Accept": "application/vnd.github+json",
+                          "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                          "User-Agent": "EPIC3D-Download-Counter",
+                      },
+                  )
+
+                  with urllib.request.urlopen(request) as response:
+                      releases = json.load(response)
+
+                  for release in releases:
+                      for asset in release.get("assets", []):
+                          repo_total += asset.get("download_count", 0)
+
+                  if len(releases) < 100:
+                      break
+
+                  page += 1
+
+              print(f"{repo}: {repo_total}")
+              total += repo_total
+
+          with open("downloads.json", "w") as file:
+              json.dump({"total": total}, file)
+
+          print(f"TOTAL: {total}")
+          PY
+
+      - name: Commit statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.json
+          git diff --cached --quiet || git commit -m "Update download statistics"
+          git push
