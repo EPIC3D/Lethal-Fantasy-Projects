@@ -1,5 +1,6 @@
 {
  "total": 2325,
+ "via_manager": 72,
  "repos": {
   "ModManager": {
    "total": 36,

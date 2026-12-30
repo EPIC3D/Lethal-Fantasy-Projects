@@ -38,6 +38,7 @@ jobs:
           ]
 
           total = 0
+          via_manager = 0  # the Mod Manager downloads the .sig file with every install and update
           details = {}  # read by the badges in the README of each repository
 
           for repo in repos:
@@ -67,9 +68,10 @@ jobs:
                   for release in releases:
                       release_total = 0
                       for asset in release.get("assets", []):
-                          # not the .sig files: the Mod Manager downloads one with every zip
                           if "-Voices-" in asset["name"] and asset["name"].endswith(".zip"):
                               voices += asset.get("download_count", 0)
+                          elif asset["name"].endswith(".zip.sig") and repo != "LethalFantasy-VoiceCrucible":
+                              via_manager += asset.get("download_count", 0)
                           elif asset["name"].endswith(".zip"):
                               release_total += asset.get("download_count", 0)
                       repo_total += release_total
@@ -88,7 +90,7 @@ jobs:
                   details[repo.replace("LethalFantasy-", "").replace("-", "")]["voices"] = voices
 
           with open("downloads.json", "w") as file:
-              json.dump({"total": total, "repos": details}, file, indent=1)
+              json.dump({"total": total, "via_manager": via_manager, "repos": details}, file, indent=1)
 
           print(f"TOTAL: {total}")
           PY
