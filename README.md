@@ -1,5 +1,9 @@
 # Lethal Fantasy Projects by EPIC3D
 
+<p align="left">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FEPIC3D%2FLethal-Fantasy-Projects%2Fmain%2Fdownloads.json&query=%24.total&label=All%20Projects%20Downloads&color=green" alt="All Projects Downloads">
+</p>
+
 This repository serves as a central hub for community-created projects developed by EPIC3D for Lethal Fantasy.
 
 Featured projects include gameplay mods, accessibility tools, AI-powered voice technologies, haptic feedback integrations, and various experimental systems designed to enhance and expand the game experience.
