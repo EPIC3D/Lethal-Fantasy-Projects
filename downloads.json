@@ -1,13 +1,14 @@
 {
- "total": 2553,
+ "total": 2325,
  "repos": {
   "ModManager": {
    "total": 36,
    "latest": 8
   },
   "TTS": {
-   "total": 472,
-   "latest": 20
+   "total": 244,
+   "latest": 20,
+   "voices": 228
   },
   "VoiceCrucible": {
    "total": 18,

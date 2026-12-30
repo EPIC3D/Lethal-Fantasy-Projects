@@ -43,6 +43,7 @@ jobs:
           for repo in repos:
               page = 1
               repo_total = 0
+              voices = 0  # voice packs of Text to Speech, counted on their own
               latest = None  # the newest release that is no pre-release
 
               while True:
@@ -67,7 +68,9 @@ jobs:
                       release_total = 0
                       for asset in release.get("assets", []):
                           # not the .sig files: the Mod Manager downloads one with every zip
-                          if asset["name"].endswith(".zip"):
+                          if "-Voices-" in asset["name"] and asset["name"].endswith(".zip"):
+                              voices += asset.get("download_count", 0)
+                          elif asset["name"].endswith(".zip"):
                               release_total += asset.get("download_count", 0)
                       repo_total += release_total
                       if latest is None and not release["prerelease"] and not release["draft"]:
@@ -81,6 +84,8 @@ jobs:
               print(f"{repo}: {repo_total}")
               total += repo_total
               details[repo.replace("LethalFantasy-", "").replace("-", "")] = {"total": repo_total, "latest": latest or 0}
+              if voices:
+                  details[repo.replace("LethalFantasy-", "").replace("-", "")]["voices"] = voices
 
           with open("downloads.json", "w") as file:
               json.dump({"total": total, "repos": details}, file, indent=1)
