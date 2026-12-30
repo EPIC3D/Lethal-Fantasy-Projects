@@ -3,7 +3,7 @@ name: Update Download Statistics
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Calculate downloads
         env:
@@ -63,7 +63,9 @@ jobs:
 
                   for release in releases:
                       for asset in release.get("assets", []):
-                          repo_total += asset.get("download_count", 0)
+                          # not the .sig files: the Mod Manager downloads one with every zip
+                          if asset["name"].endswith(".zip"):
+                              repo_total += asset.get("download_count", 0)
 
                   if len(releases) < 100:
                       break
@@ -85,4 +87,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add downloads.json
           git diff --cached --quiet || git commit -m "Update download statistics"
+          git pull --rebase
           git push
