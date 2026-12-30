@@ -1,0 +1,45 @@
+{
+ "total": 2553,
+ "repos": {
+  "ModManager": {
+   "total": 36,
+   "latest": 8
+  },
+  "TTS": {
+   "total": 472,
+   "latest": 20
+  },
+  "VoiceCrucible": {
+   "total": 18,
+   "latest": 15
+  },
+  "HandleWithCare": {
+   "total": 780,
+   "latest": 11
+  },
+  "SimHubHaptics": {
+   "total": 70,
+   "latest": 5
+  },
+  "RealityCheck": {
+   "total": 584,
+   "latest": 36
+  },
+  "Manabound": {
+   "total": 365,
+   "latest": 10
+  },
+  "LetItSnow": {
+   "total": 142,
+   "latest": 12
+  },
+  "VirtualReality": {
+   "total": 56,
+   "latest": 2
+  },
+  "Gamepad": {
+   "total": 30,
+   "latest": 4
+  }
+ }
+}
