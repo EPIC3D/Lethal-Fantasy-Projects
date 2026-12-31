@@ -1,10 +1,10 @@
 {
- "total": 2338,
- "via_manager": 79,
+ "total": 2356,
+ "via_manager": 87,
  "repos": {
   "ModManager": {
-   "total": 40,
-   "latest": 11
+   "total": 43,
+   "latest": 14
   },
   "TTS": {
    "total": 244,
@@ -16,24 +16,24 @@
    "latest": 15
   },
   "HandleWithCare": {
-   "total": 784,
-   "latest": 15
+   "total": 789,
+   "latest": 20
   },
   "SimHubHaptics": {
-   "total": 70,
-   "latest": 5
+   "total": 71,
+   "latest": 6
   },
   "RealityCheck": {
-   "total": 585,
-   "latest": 37
+   "total": 590,
+   "latest": 42
   },
   "Manabound": {
-   "total": 367,
-   "latest": 12
+   "total": 368,
+   "latest": 13
   },
   "LetItSnow": {
-   "total": 142,
-   "latest": 12
+   "total": 145,
+   "latest": 15
   },
   "VirtualReality": {
    "total": 57,
