@@ -1,10 +1,10 @@
 {
- "total": 2325,
- "via_manager": 72,
+ "total": 2330,
+ "via_manager": 73,
  "repos": {
   "ModManager": {
-   "total": 36,
-   "latest": 8
+   "total": 37,
+   "latest": 9
   },
   "TTS": {
    "total": 244,
@@ -16,8 +16,8 @@
    "latest": 15
   },
   "HandleWithCare": {
-   "total": 780,
-   "latest": 11
+   "total": 782,
+   "latest": 13
   },
   "SimHubHaptics": {
    "total": 70,
@@ -36,12 +36,12 @@
    "latest": 12
   },
   "VirtualReality": {
-   "total": 56,
-   "latest": 2
+   "total": 57,
+   "latest": 3
   },
   "Gamepad": {
-   "total": 30,
-   "latest": 4
+   "total": 31,
+   "latest": 5
   }
  }
 }
