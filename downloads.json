@@ -1,43 +1,43 @@
 {
- "total": 2457,
- "via_manager": 121,
+ "total": 2469,
+ "via_manager": 127,
  "repos": {
   "ModManager": {
-   "total": 54,
-   "latest": 7
+   "total": 56,
+   "latest": 9
   },
   "TTS": {
-   "total": 258,
-   "latest": 8,
-   "voices": 231
+   "total": 260,
+   "latest": 10,
+   "voices": 232
   },
   "VoiceCrucible": {
    "total": 18,
    "latest": 15
   },
   "HandleWithCare": {
-   "total": 815,
-   "latest": 31
+   "total": 818,
+   "latest": 34
   },
   "SimHubHaptics": {
    "total": 77,
    "latest": 8
   },
   "RealityCheck": {
-   "total": 606,
-   "latest": 49
+   "total": 608,
+   "latest": 51
   },
   "Manabound": {
    "total": 379,
    "latest": 18
   },
   "LetItSnow": {
-   "total": 150,
-   "latest": 17
+   "total": 152,
+   "latest": 19
   },
   "VirtualReality": {
-   "total": 63,
-   "latest": 6
+   "total": 64,
+   "latest": 7
   },
   "Gamepad": {
    "total": 37,
